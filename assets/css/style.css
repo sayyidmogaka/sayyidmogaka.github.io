@@ -801,3 +801,36 @@ html[data-theme="dark"] .bio-page-body .header-social :is(a, summary, button):fo
 html[data-theme="dark"] .bio-page-body .site-header nav a:focus-visible {
   outline-color: #83e1c1;
 }
+
+/* Projects: make the browser playground a clear primary action. */
+.project-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 18px 24px; margin-top: 22px; }
+.project .playground-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 13px 23px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: #0a4c49;
+  color: #fff9f0;
+  font-family: var(--sans);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+  box-shadow: 0 5px 14px rgba(10,50,53,.14);
+}
+.project .playground-button svg { flex: 0 0 24px; }
+.project .playground-button:hover { background: #063c3a; color: #fff9f0; box-shadow: 0 7px 18px rgba(10,50,53,.22); }
+.project .playground-button:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+.project .project-paper-link { font-size: .875rem; text-decoration: underline; text-underline-offset: 4px; }
+.project .playground-hint { margin: 12px 0 0; color: var(--ink-soft); font-family: var(--sans); font-size: .875rem; line-height: 1.6; }
+html[data-theme="dark"] .project .playground-button { background: #83e1c1; color: #102f2a; }
+html[data-theme="dark"] .project .playground-button:hover { background: #a6eed7; color: #102f2a; }
+@media (max-width: 480px) {
+  .project-actions { align-items: stretch; flex-direction: column; gap: 16px; }
+  .project .playground-button { width: 100%; }
+  .project .project-paper-link { align-self: flex-start; }
+}
